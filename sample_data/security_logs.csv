@@ -1,0 +1,6 @@
+timestamp,source_ip,username,event_type,description,severity,status,log_source
+2026-12-11T09:00:00,192.0.2.10,alice,login_success,Successful login,Low,Success,Demo Auth
+2026-12-11T09:01:00,198.51.100.23,admin,login_failed,Invalid password attempt,Medium,Failed,Demo Auth
+2026-12-11T09:01:10,198.51.100.23,admin,login_failed,Invalid password attempt,Medium,Failed,Demo Auth
+2026-12-11T09:01:20,198.51.100.23,admin,login_failed,Invalid password attempt,High,Failed,Demo Auth
+2026-12-11T09:05:00,203.0.113.8,bob,file_access,Sensitive demo file access,Medium,Review,Demo App
